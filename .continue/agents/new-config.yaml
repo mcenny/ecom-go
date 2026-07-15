@@ -1,0 +1,26 @@
+name: Main Config
+version: 1.0.0
+schema: v1
+models:
+  - name: Qwen2.5 Coder
+    provider: lmstudio
+    model: qwen2.5-coder
+    apiBase: http://localhost:1234/v1
+    roles:
+      - chat
+      - edit
+      - apply
+      - autocomplete
+    defaultCompletionOptions:
+      temperature: 0.2
+      maxTokens: 4096
+      contextLength: 32768
+context:
+  - provider: file
+  - provider: code
+  - provider: diff
+  - provider: terminal
+rules:
+  - For Next.js, assume the latest stable App Router setup.
+  - Prefer clean, production-ready code.
+  - Explain important tradeoffs briefly.
